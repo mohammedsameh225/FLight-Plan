@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/all.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Guides:wght@400..700&family=Playwrite+GB+S:ital,wght@0,100..400;1,100..400&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <title>Flight Plan</title>
+</head>
+<body>
+  <header class="navbar-head">
+    <div class="logo-header">
+      <a href="#home1">
+        <h2 style="background: linear-gradient(135deg, #00AEEF 0%, #007BFF 100%);
+                    -webkit-text-fill-color: transparent;
+                    -webkit-background-clip: text ;"> generate FP</h2>
+
+        
+      </a>
+    </div>
+
+    <div class="ul-header">
+      <ul>
+        <li class="li-header"><a href="#home1">home</a></li>
+        <li class="li-header"><a href="#about-us-p">About</a></li>
+        <li class="li-header"><a href="#Route">route</a></li>
+        <li class="li-header"><a href="index FP.html">flight plan</a></li>
+        <li class="li-header"><a href="#notamsPage">notams</a></li>
+        
+      </ul>
+    </div>
+
+    <div class="login-header">
+      <a href="login.html">
+        <button class="get_start" onclick="logoutCaptain()">log out </button>
+      </a>
+    </div>
+  </header>
+
+  <div class="home1" id="home1">
+    <div class="info-home1">
+      <h2 data-aos="fade-down">welcome </h2>
+      <p data-aos="fade-up">Smart flight plan for modern pilots.</p>
+    </div>
+  </div>
+
+
+
+
+
+  <!-- ظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظظ -->
+
+
+
+
+  
+
+    <header class="about-hero" id="about-us-p">
+        <div class="container">
+            <h1 class="welcome-text" data-aos="fade-down">About Us</h1>
+            <p class="subtitle" data-aos="fade-up">Smart Flight Plan For Modern Pilots.</p>
+        </div>
+    </header>
+
+    <section class="about-content">
+        <div class="container">
+            <div class="about-grid">
+                <div class="text-block">
+                    <h2 data-aos="fade-up">Our Mission</h2>
+                    
+                    <p class="en-text" data-aos="fade-left">At <strong style="color:#4c84ff;">Flight Plan </strong>, we believe that planning shouldn't ground you. We’ve harnessed the power of Artificial Intelligence to turn hours of complex calculations into seconds of pure efficiency.</p>
+                    <p class="en-text" data-aos="fade-left">Our AI doesn't just find a route; it engineers the most fuel-efficient trajectory, cutting down costs and carbon footprints without compromising safety.</p>
+                    
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card" data-aos="fade-right">
+                        <h3>90%</h3>
+                        <p>Time Saved</p>
+                    </div>
+                    <div class="stat-card" data-aos="fade-right">
+                        <h3>15%</h3>
+                        <p>Fuel Efficiency</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="team-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Meet the Crew</h2>
+            <div class="team-grid">
+                <div class="team-card" data-aos="fade-up">
+                    <div class="member-img"> <img src="css/photo/ai.jpg" alt=""></div>
+                    <h4>ali mohammed</h4>
+                    <p>Machine Learning</p>
+                </div>
+                <div class="team-card" data-aos="fade-up">
+                    <div class="member-img"><img src="css/photo/front.jpg" alt=""></div>
+                    <h4>mohammed sameh</h4>
+                    <p>front-end</p>
+                </div>
+                <div class="team-card" data-aos="fade-up">
+                    <div class="member-img"><img src="css/photo/back.jpg" alt=""></div>
+                    <h4>seif ahmed</h4>
+                    <p>back-end</p>
+                </div>
+                <div class="team-card" data-aos="fade-down">
+                    <div class="member-img"><img src="css/photo/ai.jpg" alt=""></div>
+                    <h4>mohammed atef</h4>
+                    <p>Machine Learning </p>
+                </div>
+                <div class="team-card" data-aos="fade-down">
+                    <div class="member-img"><img src="css/photo/back.jpg" alt=""></div>
+                    <h4>basmala ahmed</h4>
+                    <p>back-end</p>
+                </div>
+                <div class="team-card" data-aos="fade-down">
+                    <div class="member-img"><img src="css/photo/ui.jpg" alt=""></div>
+                    <h4>sama ehab</h4>
+                    <p>UI/UX design</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    
+
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!--                                         page                                    -->
+
+
+  <div id="main-app">
+    <div class="page" id="Route">
+    <h1 class="title" data-aos="fade-right">Route Optimization</h1>
+
+    <!-- Top Section -->
+    <div class="top-grid">
+      <!-- Flight Settings -->
+      <div class="card" data-aos="fade-down" data-aos-delay="100">
+        <div class="card-header">Flight Settings</div>
+        <div class="card-body">
+          <div class="form-grid">
+            <div class="field">
+              <label>Departure</label>
+              <select>
+                <option>CAI</option>
+              </select>
+            </div> <br>
+
+            <div class="field">
+              <label>Destination</label>
+              <select>
+                <option>HBE</option>
+              </select>
+            </div> <br>
+
+            <div class="field">
+              <label>Aircraft Type</label>
+              <select>
+                <option>Boeing 111</option>
+              </select>
+            </div>
+
+            <!-- <div class="field">
+              <label>Cruise Speed</label>
+              <select>
+                <option>100 kts</option>
+              </select>
+            </div> -->
+
+            <!-- <div class="field field-wide">
+              <label>Fuel Burn Rate</label>
+              <select>
+                <option>1400 kg/hr</option>
+              </select>
+            </div> -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Weather & Constraints -->
+      <div class="card" data-aos="fade-up" data-aos-delay="100">
+        <div class="card-header">Weather & Constraints</div>
+        <div class="card-body weather-wrap">
+          <div class="weather-left">
+            <div class="weather-box">
+              <span class="weather-icon">☁️</span>
+              <div>
+                <strong>Winds Aloft:</strong> 
+              </div>
+            </div>
+
+            <div class="weather-box">
+              <span class="weather-icon">⛈️</span>
+              <div>
+                <strong>Storm Zones:</strong> 
+              </div>
+            </div>
+
+            <label class="check-row">
+              <input type="checkbox" checked />
+              <span>Avoid Restricted Airspaces</span>
+            </label>
+
+            <label class="check-row">
+              <input type="checkbox" checked />
+              <span>Avoid High Terrain</span>
+            </label>
+          </div>
+
+          <div class="weather-right">
+            <div class="legend-item"><span class="lg-icon">⛈️</span> Thunderstorms</div>
+            <div class="legend-item"><span class="lg-icon">⚠️</span> Turbulence</div>
+            <div class="legend-item"><span class="lg-icon restricted">R</span> Restricted Area</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+    <!-- Middle Section -->
+    <div class="middle-grid">
+
+
+      <!-- Map -->
+      <div class="card map-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="map-area">
+
+          <img src="css/photo/a8af4044702660b6a5e668d9e163dfef 2.png" alt="Map" >
+
+          
+          <div class="map-legend">
+            <div><span>⛈️</span> Thunderstorms</div>
+            <div><span>⚠️</span> Turbulence</div>
+            <div><span class="restricted">R</span> Restricted Area</div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Route Summary -->
+      <div class="card summary-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="card-header">Route Summary</div>
+        <div class="card-body summary-body">
+          <div class="summary-row"><strong>Route:</strong> value ?</div>
+          <div class="summary-row"><span>Distance:</span> <strong>value ?</strong></div>
+          <div class="summary-row"><span>Estimated Time:</span> <strong>value ?</strong></div>
+          <div class="summary-row"><span>Fuel Burn:</span> <strong>value ?</strong></div>
+
+          <div class="risk-title">Risk Analysis:</div>
+          <div class="risk-item">✔ Low Weather Risk</div>
+          <div class="risk-item">✔ Avoided Restricted Zones</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Controls -->
+    <div class="bottom-route-tabs" id="routeTabs" data-aos="fade-right" data-aos-delay="200">
+      <button class="route-tab active" data-route="fuel">Fuel Efficient</button>
+      <button class="route-tab" data-route="fast">Fastest Route</button>
+      <button class="route-tab" data-route="safe">Safest Route</button>
+    </div>
+
+    <!-- Bottom Stats -->
+    <div class="bottom-grid" data-aos="fade-right" data-aos-delay="200">
+      <div class="stat-card">
+        <div class="stat-head">Estimated Fuel Burn</div>
+        <div class="stat-value">value ?</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-head">Flight Time (ETE)</div>
+        <div class="stat-value">value ?</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-head">Risk Assessment</div>
+        <div class="stat-value low-risk">LOW RISK ✔</div>
+        <!-- <div class="stat-sub"></div> -->
+      </div>
+
+      <div class="generate-box">
+        <a href="index FP.html"> <button class="generate-btn">Generate Flight Plan</button> </a>
+      </div>
+    </div>
+  </div>
+
+
+  <!--                              page2                                        -->
+
+
+
+  <div class="wrap" >
+    <div class="tabs-top" data-aos="fade-down">
+      <div class="ttab ttab-info" >🗒 Airport Info</div>
+      <div class="ttab active" onclick="showTab('notams')">NOTAMs</div>
+      <div class="ttab" onclick="showTab('weather')">Weather</div>
+    </div>
+
+    <div class="main">
+
+      <div class="sidebar" data-aos="fade-right">
+        <div class="sid-header">
+          <div class="sid-icon">✈</div>
+          <div>
+            <div class="sid-title">Airport name</div>
+            <div class="sid-sub">pilot name</div>
+          </div>
+        </div>
+        <div class="info-row"><span class="info-label">ICAO:</span> <b>value ?</b></div>
+        <div class="info-row"><span class="info-label">Name:</span> value ?</div>
+        <div class="info-row"><span class="info-label">Location:</span> value ?</div>
+        <div class="info-row"><span class="info-label">Elevation:</span> value ?</div>
+        <div class="info-row"><span class="info-label">Time zone:</span> value ?</div>
+
+        <div class="section-title" style="font-size: 19px;">Runways</div>
+        <div class="rwy-row"><span class="rwy-label">RWY</span> 04L / 24, 2500 MHz</div>
+        <div class="rwy-row"><span class="rwy-label">RWY</span> 22R / 28, 2500 MHz</div>
+        <div class="rwy-row"><span class="rwy-label">RWY</span> 13L / 24, 2890 MHz</div>
+        <div class="rwy-row"><span class="rwy-label">RWY</span> 15L / 24, 2080 MHz</div>
+
+        <div style="height:10px;"></div>
+        <div class="freq-row"><span class="freq-label">ATIS</span><span  >value ?</span></div>
+        <div class="freq-row"><span class="freq-label">Ground</span><span  >value ?</span></div>
+        <div class="freq-row"><span class="freq-label">Tower</span><span  >value ?</span></div>
+        <div class="freq-row"><span class="freq-label">Approach</span><span  >value ?</span></div>
+        
+        <button class="save-btn">Save & Export Flight Plan</button>
+      </div>
+
+
+
+    <div class="content" id="notamsPage" data-aos="fade-left">
+
+
+      
+
+        <div class="search-bar">
+          <span class="search-ico">🔍</span>
+          <input type="search" placeholder="Search NOTAMs..." />
+        </div>
+
+        <div class="notam-card notam-card1">
+          <div class="nc-header">
+            <div class="nc-left">
+              <div class="warn-icon">!</div>
+              <span class="nc-title">KJFK &nbsp; RWY</span>
+            </div>
+            <span class="nc-date">May 10, 2024 •</span>
+          </div>
+          <div class="nc-desc"><b>Runway 04L closed</b>, ILS 04L O/S (<u>Walid</u> until May 30, 2024 - 22.30 UTC)</div>
+
+          <div class="show-notams">
+              <span class="notams-info"> 
+                <p>A0512/26 NOTAMN</p>
+                <p>Q) KJFK/QMRXX/IV/NBO/A/000/999/4038N07346W005</p>
+                <p>A) KJFK</p>
+                <p>B) 2605050400</p>
+                <p>C) 2605302230</p>
+                <p>E) RWY 04L CLOSED, ILS 04L O/S DUE TO MAINT. WALID UNTIL MAY 30, 2026 - 2230 UTC.)</p>
+              </span>
+          </div>
+          
+        </div>
+
+        <div class="notam-card notam-card1 ">
+          <div class="nc-header">
+            <div class="nc-left">
+              <div class="warn-icon">!</div>
+              <span class="nc-title">KJFK &nbsp; RWY</span>
+            </div>
+            <span class="nc-date">May 12, 2024 •</span>
+          </div>
+          <div class="nc-desc"><b>Runway 22R</b> threshold displaced by <b>600 ft</b>. Revises Delc.Dgsads</div>
+          
+          <div class="show-notams2">
+              <span class="notams-info2"> 
+                A0512/24 NOTAMN <br>
+              Q) KJFK/QMXXX/IV/NBO/A/000/999/4038N07346W005 <br>
+              A) KJFK <br>
+              B) 2405120000 <br>
+              C) 2408122359 <br>
+              E) RWY 22R THR DISPLACED BY 600 FT. REVISES DELC.DGSADS.
+              </span>
+          </div>
+
+
+
+
+        </div>
+
+        <div class="notam-card notam-card1">
+          <div class="nc-header">
+            <div class="nc-left">
+              <div class="warn-icon">!</div>
+              <span class="nc-title">KJFK &nbsp; TWR</span>
+            </div>
+            <span class="nc-date">May 17 - 25, 2024 •</span>
+          </div>
+          <div class="nc-desc"><b>Tower</b> working frequency changed to <b>118.10</b> MHz Date:6</div>
+
+
+          <div class="show-notams2">
+              <span class="notams-info2"> 
+                A0844/24 NOTAMN <br>
+                Q) KJFK/QCATW/IV/NBO/A/000/999/4038N07346W005 <br>
+                A) KJFK <br>
+                B) 2405170000 <br>
+                C) 2405252359 <br>
+                E) TWR WORKING FREQ CHANGED TO 118.10 MHZ DUE TO MAINT. 
+                              
+              </span>
+          </div>
+
+        </div>
+
+        <div class="notam-card notam-card1">
+          <div class="nc-header">
+            <div class="nc-left">
+              <div class="warn-icon">!</div>
+              <span class="nc-title">KJFK &nbsp; APRON <span class="nc-badge">K103</span></span>
+            </div>
+            <span class="nc-date">May 17 - 25, 2024 •</span>
+          </div>
+          <div class="nc-desc"><b>Apron A East</b> closed until May 25 D, 2024</div>
+
+
+
+          <div class="show-notams2">
+              <span class="notams-info2"> 
+               A1103/24 NOTAMN <br>
+                Q) KJFK/QMALT/IV/NBO/A/000/999/4038N07346W005 <br>
+                A) KJFK <br>
+                B) 2405170000 <br>
+                C) 2405252359 <br>
+                E) APRON A EAST CLOSED UNTIL MAY 25 2024 DUE TO MAINT.
+              </span>
+          </div>
+
+          
+        </div>
+
+        <div class="notam-card notam-card1">
+          <div class="nc-header">
+            <div class="nc-left">
+              <div class="warn-icon">!</div>
+              <span class="nc-title">KJFK &nbsp; RWY</span>
+            </div>
+            <span class="nc-date">May 17 - 25, 2024 •</span>
+          </div>
+          <div class="nc-desc"><b>Runway 31L</b> Edge Lights U/S. BerJore June 5, 2024</div>
+          <div class="show-notams2">
+              <span class="notams-info2"> 
+                A1522/24 NOTAMN <br>
+                Q) KJFK/QLAAS/IV/NBO/A/000/999/4038N07346W005 <br>
+                A) KJFK <br>
+                B) 2405170000 <br>
+                C) 2406052359 <br>
+                E) RWY 31L EDGE LIGHTS U/S. BEFORE JUN 05 2024.
+              
+              </span>
+          </div>
+          
+        </div>
+
+        <div class="bottom-bar">
+          <button class="export-btn"> Export Briefing </button>
+        </div>
+        
+
+    </div> 
+
+
+
+
+
+<!--                        weather page                  -->
+
+
+
+
+    <div class="wx-page"  id="weatherPage" >
+
+        <div class="wx-search">
+          <span class="wx-search-ico">&#128269;</span>
+          <input type="search" placeholder="Search your location" />
+          
+        </div>
+
+        <div class="wx-grid">
+
+          <div class="wx-card wx-current">
+            <div class="wx-loc">&#128205; Sidoarjo, Indonesia</div>
+            <div class="wx-dayname">Sunday</div>
+            <div class="wx-datestr">04 Aug, 2024</div>
+            <div class="wx-mid">
+              <div class="wx-cloud">&#9928;&#65039;</div>
+              <div class="wx-temps">
+                <div class="wx-temp-main">28°C</div>
+                <div class="wx-temp-sub">/24°C</div>
+              </div>
+            </div>
+            <div class="wx-desc">Heavy Rain</div>
+            <div class="wx-feels">Feels like 31°</div>
+          </div>
+
+          <div class="wx-card wx-highlight">
+            <div class="wx-hl-title">Today's Highlight</div>
+            <div class="wx-hl-grid">
+              <div class="wx-hl-item">
+                <div class="wx-hl-label">&#127788; pressure</div>
+                <div class="wx-hl-val">1008 <span class="wx-hl-unit">hPa</span></div>
+                <!-- <div class="wx-hl-note">9:00 AM</div> -->
+              </div>
+              <div class="wx-hl-item">
+                <div class="wx-hl-label">&#128167; Humidity</div>
+                <div class="wx-hl-val">85 <span class="wx-hl-unit">%</span></div>
+                <div class="wx-hl-note">Humidity is good</div>
+              </div>
+              <div class="wx-sun-item">
+                <div class="wx-country-ico"><img src="css/photo/wind.webp"></div>
+                <div>
+                  <div class="wx-sun-label">Wind Direction</div>
+                  <div class="wx-sun-time">223.0</div>
+                </div>
+              </div>
+              <div class="wx-hl-item">
+                <div class="wx-hl-label">&#9728; time</div>
+                <div class="wx-hl-val">4 <span class="wx-hl-unit">Am</span></div>
+                <!-- <div class="wx-hl-note">Moderate UV</div> -->
+              </div>
+              <div class="wx-hl-item">
+                <div class="wx-hl-label">&#128065; Visibility</div>
+                <div class="wx-hl-val">5 <span class="wx-hl-unit">km</span></div>
+                <div class="wx-hl-note">9:00 AM</div>
+              </div>
+              <div class="wx-sun-item">
+                <div class="wx-sun-ico">💨</div>
+                <div>
+                  <div class="wx-sun-label"> Wind Speed</div>
+                  <div class="wx-sun-time">3.6 KM/h</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="wx-card wx-others">
+            <div class="wx-others-header">
+              <div class="wx-others-title">Others Countries</div>
+              
+            </div>
+            <div class="wx-country-row">
+              <div>
+                <div class="wx-country-name">Australia</div>
+                <div class="wx-city-name">Canberra</div>
+                <div class="wx-city-desc">Sunny</div>
+              </div>
+              <div class="wx-country-ico">&#9728;&#65039;</div>
+              <div class="wx-country-temp">32° <span>/24°</span></div>
+            </div>
+            <div class="wx-country-row">
+              <div>
+                <div class="wx-country-name">Japan</div>
+                <div class="wx-city-name">Tokyo</div>
+                <div class="wx-city-desc">Mostly Sunny</div>
+              </div>
+              <div class="wx-country-ico">&#9925;</div>
+              <div class="wx-country-temp">30° <span>/19°</span></div>
+            </div>
+          </div>
+
+          <div class="wx-card wx-forecast">
+            <div class="wx-fc-title">10 Day Forecast</div>
+            <div class="wx-fc-row">
+              <div class="wx-fc-day">
+                <div class="wx-fc-name">Today</div>
+                <div class="wx-fc-ico">&#9928;&#65039;</div>
+                <div class="wx-fc-temp">28°C</div>
+              </div>
+              <div class="wx-fc-day">
+                <div class="wx-fc-name">Mon</div>
+                <div class="wx-fc-ico">&#9925;</div>
+                <div class="wx-fc-temp">31°C</div>
+              </div>
+              <div class="wx-fc-day">
+                <div class="wx-fc-name">Tue</div>
+                <div class="wx-fc-ico">&#9928;&#65039;</div>
+                <div class="wx-fc-temp">27°C</div>
+              </div>
+              <div class="wx-fc-day">
+                <div class="wx-fc-name">Wed</div>
+                <div class="wx-fc-ico">&#9925;</div>
+                <div class="wx-fc-temp">29°C</div>
+              </div>
+              <div class="wx-fc-day">
+                <div class="wx-fc-name">Thu</div>
+                <div class="wx-fc-ico">&#9925;</div>
+                <div class="wx-fc-temp">32°C</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  </div>
+  
+
+
+
+  <div class="copy">
+    <p>© 2026 Flight Plan, Inc.</p>
+  </div>
+
+
+
+
+
+
+
+
+  <script src="js/main.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <script>
+      AOS.init({
+        duration: 1000,
+        once: true,
+        offset: 100 
+      });
+  </script>
+</body>
+</html>
